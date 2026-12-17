@@ -81,4 +81,34 @@ SELECT *
 FROM courses;
 
 
+SELECT student_name
+FROM students;
+
+SELECT student_name,age
+FROM students;
+
+SELECT teacher_name
+FROM teachers;
+
+SELECT course_name
+FROM courses;
+
+SELECT student_name,student_id
+FROM students;
+
+SELECT department_name
+FROM departments;
+
+--DISTINCT--REMOVES DUPLICATE VALUES AND DISPLAYS UNIQUE VALUES
+SELECT DISTINCT department_id
+FROM students;
+
+SELECT DISTINCT age
+FROM students;
+
+SELECT DISTINCT department_id
+FROM teachers;
+
+SELECT DISTINCT teacher_id
+FROM courses;
 
